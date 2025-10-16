@@ -1,0 +1,11 @@
+ul {
+  list-style-type: none;
+  /* display: inline; */
+  position: absolute;
+  background-color: red;
+  top: 120px;
+  left: 120px;
+  border-radius: 12px;
+  display: list-item;
+  align-items: start;
+}
