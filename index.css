@@ -5,4 +5,49 @@
   padding: 12px;
   border-radius: 12px;
   margin: 12px;
+
+  /* animation: ali 1s ease-in-out 1 reverse; */
+  transition: 12s;
+}
+.text {
+  animation: ali 12s ease-in-out infinite reverse;
+  background-color: black;
+  color: sandybrown;
+  padding: 12px;
+  margin-top: 12px;
+}
+.left {
+  display: block;
+  background-color: aqua;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 12px;
+  border-radius: 12px;
+
+  font-weight: 900;
+  margin: 12px;
+  /* animation: left 4s ease-in-out 1 reverse; */
+  transition: 1s;
+}
+@keyframes left {
+  0% {
+    /* transform: rotate(10deg); */
+    /* translate: 10px; */
+  }
+
+  100% {
+    /* transform: rotate(30deg); */
+    translate: 1200px;
+  }
+}
+@keyframes ali {
+  0% {
+    /* transform: rotate(10deg); */
+    /* translate: 10px; */
+  }
+
+  100% {
+    /* transform: rotate(30deg); */
+    translate: -1200px;
+  }
 }
